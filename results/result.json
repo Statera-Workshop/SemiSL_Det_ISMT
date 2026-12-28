@@ -1,0 +1,17 @@
+{
+ "name": "semidet_ismt",
+ "group": "SEMISL_A",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "mAP50 not above the supervised-only reference",
+ "metric": "val mAP50 (Car, Pedestrian, Cyclist)",
+ "value": 0.1482,
+ "chance": 0.3137,
+ "first10_loss": 2.55506,
+ "last10_loss": 0.26318,
+ "gpu_h": 0.062,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-28 19:36",
+ "notes": "ISMT (Yang et al. 2021) reduced: two EMA teachers (decay 0.999 and 0.99) - their sigmoid heat-maps are averaged before decoding (pseudo boxes >= 0.5), mean-teacher interaction of the two rounds; 501 labelled / 4510 unlabelled / 2470 val frames; 6000 steps, evaluated with the EMA teacher; seed 777"
+}
